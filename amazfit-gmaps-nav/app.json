@@ -1,0 +1,48 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 1085274,
+    "appName": "Bản đồ",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "personal",
+    "description": "Dẫn đường từng ngã rẽ theo tuyến đường Google Maps"
+  },
+  "permissions": ["gps"],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "target": "1.0.1",
+      "minVersion": "1.0.0"
+    }
+  },
+  "targets": {
+    "trex2": {
+      "module": {
+        "page": {
+          "pages": ["page/index"]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        { "name": "t-rex2", "deviceSource": 418 },
+        { "name": "t-rex2-w", "deviceSource": 419 }
+      ],
+      "designWidth": 454
+    }
+  },
+  "i18n": {
+    "en-US": { "appName": "Maps Nav" },
+    "vi-VN": { "appName": "Bản đồ" }
+  },
+  "defaultLanguage": "en-US"
+}

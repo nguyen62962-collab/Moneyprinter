@@ -1,0 +1,16 @@
+{
+  "name": "amazfit-gmaps-nav",
+  "version": "1.0.0",
+  "description": "Turn-by-turn navigation for Amazfit T-Rex 2 (Zepp OS) from Google Maps links",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "icons": "python3 tools/make_icons.py assets/trex2",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^1.0.0"
+  }
+}
